@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title> Ande Mohan Krishna</title>
+	<meta name="description" content="Personal portfolio of Ande Mohan Krishna — developer and designer.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/styles.css">
+	<link rel="icon" href="images/favicon.png">
+</head>
+<body>
+	<canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+	<header class="site-header" role="banner">
+		<a class="brand" href="#home">Ande Mohan Krishna</a>
+		<nav class="site-nav" aria-label="Primary">
+			<button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">☰</button>
+			<ul id="nav-menu" class="nav-menu">
+				<li><a href="#home" class="nav-link">Home</a></li>
+				<li><a href="#about" class="nav-link">About</a></li>
+				<li><a href="#skills" class="nav-link">Skills</a></li>
+				<li><a href="#education" class="nav-link">Education</a></li>
+				<li><a href="#projects" class="nav-link">Projects</a></li>
+				<li><a href="#contact" class="nav-link">Contact</a></li>
+			</ul>
+		</nav>
+		
+	</header>
+
+	<main id="home" class="site-main" role="main">
+		<section class="hero" aria-label="Hero">
+			<div class="hero-content container">
+				<div class="hero-grid">
+					<div class="hero-text">
+						<h1>Hi, I'm <span class="accent">Ande Mohan Krishna</span></h1>
+						<p class="subtitle typewriter-roles">Java Developer, HTML, CSS and JavaScript</p>
+						<div class="cta-group">
+							<a href="resume.pdf" class="btn btn-primary" target="_blank" rel="noopener">View Resume</a>
+							<a href="resume.pdf" class="btn btn-ghost" download>Download Resume</a>
+						</div>
+					</div>
+					<div class="hero-image">
+						<div class="profile-container">
+							<img src="images/profile.jpg"  class="hero-avatar">
+							<div class="hero-glow"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="about section" aria-label="About">
+			<div class="container grid-2">
+				<div>
+					<h2>About Me</h2>
+					<p>AI and Data Science professional with proven experience in developing and deploying machine learning models and analyzing complex datasets to uncover actionable business insights. Proficient in Python, SQL, and key data science libraries including Pandas, Scikit-learn, and TensorFlow. Possesses a strong foundation in statistical analysis, data preprocessing, and algorithm design. Skilled in building end-to-end data pipelines and integrating models into production environments for real-world impact. Experienced in data visualization using Matplotlib, Seaborn, and Power BI to support informed, data-driven decision-making. Recognized for a collaborative approach, strong analytical thinking, and a passion for leveraging data to deliver intelligent, scalable, and impactful business solutions. Experienced in creating end-to-end data pipelines and deploying models in production environments. Adept at visualizing data using Matplotlib, Seaborn, and Power BI to support data-driven decisions. Collaborative team player with a problem-solving mindset and a passion for leveraging data to create impactful solutions.</p>
+				</div>
+				<div class="about-card">
+					<img src="images/profile.jpg"  class="avatar">
+				</div>
+			</div>
+		</section>
+
+		<section id="skills" class="skills section" aria-label="Technical Skills">
+			<div class="container">
+				<h2>Technical Skills</h2>
+				<div class="skills-grid">
+					<div class="skill-category">
+						<h3>Programming Languages</h3>
+						<div class="skill-items">
+							<div class="skill-tag">Python</div>
+							<div class="skill-tag">Java</div>
+							<div class="skill-tag">C</div>
+						</div>
+					</div>
+					<div class="skill-category">
+						<h3>Tools & IDEs</h3>
+						<div class="skill-items">
+							<div class="skill-tag">VS Code</div>
+							<div class="skill-tag">Jupyter Notebook</div>
+							<div class="skill-tag">Microsoft Office</div>
+						</div>
+					</div>
+					<div class="skill-category">
+						<h3>Databases</h3>
+						<div class="skill-items">
+							<div class="skill-tag">SQL</div>
+							<div class="skill-tag">MongoDB</div>
+							<div class="skill-tag">NoSQL</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="education" class="education section" aria-label="Education">
+			<div class="container">
+				<h2>Education</h2>
+				<div class="education-grid">
+					<div class="education-card card">
+						<div class="education-icon">🎓</div>
+						<h3>Bachelor of Technology - AI & Data Science</h3>
+						<p class="institution">CMS College of Engineering and Technology</p>
+						<p class="details">Coimbatore, Tamil Nadu | 2022 - 2026 | CGPA: 7.00</p>
+					</div>
+					<div class="education-card card">
+						<div class="education-icon">📚</div>
+						<h3>Intermediate | MPC</h3>
+						<p class="institution">Narayana Junior College</p>
+						<p class="details">Guntur, Andhra Pradesh | 2020 - 2022 | Percentage: 64.6%</p>
+					</div>
+					<div class="education-card card">
+						<div class="education-icon">🏫</div>
+						<h3>SSC</h3>
+						<p class="institution">Narayana EM High School</p>
+						<p class="details">Ponnur, Andhra Pradesh | 2019 - 2020 | Percentage: 79.3%</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="projects" class="projects section" aria-label="Projects">
+			<div class="container">
+				<div class="section-head">
+					<h2>Projects</h2>
+				</div>
+				<div id="project-grid" class="project-grid" aria-live="polite"></div>
+			</div>
+		</section>
+
+		<section id="certifications" class="section" aria-label="Certifications">
+			<div class="container">
+				<h2>Certifications</h2>
+				<div class="cert-grid">
+					<div class="cert-card card">
+						<h3>Oracle AI Foundation Associate</h3>
+						<p class="institution">Oracle</p>
+						<p class="details">Online Certification Program </p>
+						<a href="certificates/oracle-ai-foundation-associate.pdf" class="btn btn-primary" target="_blank" rel="noopener">View Certificate</a>
+					</div>
+					<div class="cert-card card">
+						<h3>Mobile Application Development</h3>
+						<p class="institution">Student Hackathon</p>
+						<p class="details">Training program</p>
+						<a href="certificates/mobile-app-development.pdf" class="btn btn-primary" target="_blank" rel="noopener">View Certificate</a>
+					</div>
+					<div class="cert-card card">
+						<h3>UI & UX Design</h3>
+						<p class="institution">IBM Skills Build</p>
+						<p class="details">Online Certification Program</p>
+						<a href="certificates/ibm-ui-ux-design.pdf" class="btn btn-primary" target="_blank" rel="noopener">View Certificate</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" class="contact section" aria-label="Contact">
+			<div class="container">
+				<h2>Get In Touch</h2>
+				<div class="contact-grid">
+					<div class="contact-item">
+						<a class="contact-icon" href="tel:+916305919228" aria-label="Call +91 63059 19228">
+							<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V21a1 1 0 01-1 1C10.85 22 2 13.15 2 2a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.2 2.2z"/></svg>
+						</a>
+						<span class="contact-label">Phone</span>
+					</div>
+					<div class="contact-item">
+						<a class="contact-icon" href="mailto:andemohankrishna2004@gmail.com" aria-label="Email andemohankrishna2004@gmail.com">
+							<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+						</a>
+						<span class="contact-label">Email</span>
+					</div>
+					<div class="contact-item">
+						<a class="contact-icon" href="https://www.linkedin.com/in/ande-mohan-krishna-30a325389" target="_blank" rel="noreferrer noopener" aria-label="Open LinkedIn profile">
+							<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M19 6h-3V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2H5a3 3 0 00-3 3v2h20V9a3 3 0 00-3-3zM10 4h4v2h-4V4zm-8 9v4a3 3 0 003 3h14a3 3 0 003-3v-4H2z"/></svg>
+						</a>
+						<span class="contact-label">LinkedIn</span>
+					</div>
+					<div class="contact-item">
+						<a class="contact-icon" href="https://github.com/Mohan-coder-0099" target="_blank" rel="noreferrer noopener" aria-label="Open GitHub profile">
+							<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.93 5.3.93 11.57c0 4.86 3.15 8.98 7.5 10.43.55.1.75-.24.75-.53 0-.26-.01-1.13-.02-2.05-3.05.66-3.7-1.29-3.7-1.29-.5-1.27-1.22-1.61-1.22-1.61-.99-.67.08-.66.08-.66 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.56 1.2 3.18.92.1-.71.38-1.2.69-1.48-2.44-.28-5-1.22-5-5.42 0-1.19.43-2.16 1.13-2.93-.11-.28-.49-1.42.11-2.96 0 0 .93-.3 3.05 1.12.88-.24 1.82-.36 2.76-.36.94 0 1.88.12 2.76.36 2.12-1.42 3.05-1.12 3.05-1.12.6 1.54.22 2.68.11 2.96.7.77 1.13 1.74 1.13 2.93 0 4.21-2.56 5.13-5 5.4.4.34.74 1.01.74 2.03 0 1.47-.01 2.65-.01 3.02 0 .29.2.64.75.53 4.35-1.45 7.5-5.57 7.5-10.43C23.07 5.3 18.27.5 12 .5z"/></svg>
+						</a>
+						<span class="contact-label">GitHub</span>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer" role="contentinfo">
+		<div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:20px;">
+			<p>© <span id="year"></span> Ande Mohan Krishna</p>
+			<!-- 3D Rotating Logo -->
+			<div class="logo-3d rotate" style="width:40px;height:40px;background:linear-gradient(45deg,var(--accent),var(--accent-2));border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold;color:var(--bg);box-shadow:var(--glow);"></div>
+		</div>
+	</footer>
+
+	<script src="https://unpkg.com/three@0.160.0/build/three.min.js" integrity="sha384-cWbX6vVgqFZy8y/7rY0k1Jr2Yj6v9V8n9R9t+Z3C8wJz7yxR4kOG1uLC9dZfQ4c/" crossorigin="anonymous"></script>
+	<script src="js/main.js" defer></script>
+</body>
+</html>
